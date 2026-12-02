@@ -6,6 +6,36 @@
       <description>最近的10条笔记 on Learn2Live</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
+    <title>202606252211最小公倍数</title>
+    <link>https://guyueshui.github.io/__zettel/202606252211%E6%9C%80%E5%B0%8F%E5%85%AC%E5%80%8D%E6%95%B0</link>
+    <guid>https://guyueshui.github.io/__zettel/202606252211%E6%9C%80%E5%B0%8F%E5%85%AC%E5%80%8D%E6%95%B0</guid>
+    <description><![CDATA[ 最小公倍数 什么是最小公倍数？ 对于 a, b \in Z，若有 p \in Z 使得 a~|~p 且 b ~|~ p，则称 p 是 a,b 的公倍数。公倍数不止一个，其中最小的称为最小公倍数，记作 \text{lcm(a,~b)}. ]]></description>
+    <pubDate>Wed, 02 Dec 2026 09:27:47 GMT</pubDate>
+  </item><item>
+    <title>202612011040pele-example</title>
+    <link>https://guyueshui.github.io/__zettel/202612011040pele-example</link>
+    <guid>https://guyueshui.github.io/__zettel/202612011040pele-example</guid>
+    <description><![CDATA[ pele-example Pele is a lightweight open source library that renders Mermaid diagrams to SVG, themed with CSS variables. ]]></description>
+    <pubDate>Wed, 02 Dec 2026 09:27:47 GMT</pubDate>
+  </item><item>
+    <title>leet105.从前序与中序遍历序列构造二叉树</title>
+    <link>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet105.construct-binary-tree-from-preorder-and-inorder-traversal</link>
+    <guid>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet105.construct-binary-tree-from-preorder-and-inorder-traversal</guid>
+    <description><![CDATA[ 题目描述 给定两个整数数组 preorder 和 inorder ，其中 preorder 是二叉树的先序遍历， inorder 是同一棵树的中序遍历，请构造二叉树并返回其根节点。 示例 1: 输入: preorder = [3,9,20,15,7], inorder = [9,3,15,20,7] 输出: [3,9,20,null,null,15,7] 示例 2: 输入: preorder = [-1], inorder = [-1] 输出: [-1] 提示: 1 &lt;= preorder.length &lt;= 3000 inorder.length == preorder.leng... ]]></description>
+    <pubDate>Wed, 02 Dec 2026 09:27:47 GMT</pubDate>
+  </item><item>
+    <title>leet297.二叉树的序列化与反序列化</title>
+    <link>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet297.serialize-and-deserialize-binary-tree</link>
+    <guid>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet297.serialize-and-deserialize-binary-tree</guid>
+    <description><![CDATA[ 题目描述 序列化是将一个数据结构或者对象转换为连续的比特位的操作，进而可以将转换后的数据存储在一个文件或者内存中，同时也可以通过网络传输到另一个计算机环境，采取相反方式重构得到原数据。 请设计一个算法来实现二叉树的序列化与反序列化。这里不限定你的序列 / 反序列化算法执行逻辑，你只需要保证一个二叉树可以被序列化为一个字符串并且将这个字符串反序列化为原始的树结构。 提示: 输入输出格式与 LeetCode 目前使用的方式一致，详情请参阅 LeetCode 序列化二叉树的格式。你并非必须采取这种方式，你也可以采用其他的方法解决这个问题。 示例 1： 输入：root = [1,2,3,null,nu... ]]></description>
+    <pubDate>Wed, 02 Dec 2026 09:27:47 GMT</pubDate>
+  </item><item>
+    <title>二分法</title>
+    <link>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/%E4%BA%8C%E5%88%86%E6%B3%95</link>
+    <guid>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/%E4%BA%8C%E5%88%86%E6%B3%95</guid>
+    <description><![CDATA[  Slogan 有单调性的地方就有二分。 手写 lowerbound lowerbound 说起来也就是个二分。参考灵神的二分法视频教程，写出三种二分区间。 Key Insight 不要像传统二分那样去找答案在哪，而是要把区间之外的元素想清楚。 以闭区间为例，定义区间 [L, R]，我们想要知道区间里面的元素和 target 之间的大小关系。准确说，我们是要知道区间外的元素和 target 之间的大小关系。区间内的元素总是还未访问的。取区间中点 M，如果 ，我们立刻知道 若 A[M] &lt; target，则 [L, M] 内的元素都小于 target. ]]></description>
+    <pubDate>Wed, 02 Dec 2026 09:27:47 GMT</pubDate>
+  </item><item>
     <title>202606161406排列组合</title>
     <link>https://guyueshui.github.io/__zettel/202606161406%E6%8E%92%E5%88%97%E7%BB%84%E5%90%88</link>
     <guid>https://guyueshui.github.io/__zettel/202606161406%E6%8E%92%E5%88%97%E7%BB%84%E5%90%88</guid>
@@ -35,36 +65,6 @@
     <guid>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/%E5%AD%97%E7%AC%A6%E4%B8%B2%E5%93%88%E5%B8%8C</guid>
     <description><![CDATA[ 秦九韶算法 秦九韶算法（也叫霍纳法则，Horner’s method）是一种快速计算多项式值的方法，核心思想是把多项式改写成嵌套乘法，从而把 O(n^2) 的朴素求值降到 O(n)。 通常，要计算多项式 P(x) = a_nx^n + a_{n-1}x^{n-1} + \cdots + a_1x + a_0 朴素做法是逐项计算 x^k 再乘系数相加。算 x^k 需要k次乘法，总乘法次数约 n(n+1)/2，复杂度是 O(n^2). ]]></description>
     <pubDate>Thu, 26 Nov 2026 09:39:17 GMT</pubDate>
-  </item><item>
-    <title>202606120940快速幂</title>
-    <link>https://guyueshui.github.io/__zettel/202606120940%E5%BF%AB%E9%80%9F%E5%B9%82</link>
-    <guid>https://guyueshui.github.io/__zettel/202606120940%E5%BF%AB%E9%80%9F%E5%B9%82</guid>
-    <description><![CDATA[ 快速幂 问题：求一个非负数的n次方。数学表达， f_b(n) = b^n, b &gt; 0, n \ge 0 其中，b 叫底数，n 叫次数，b^n 成为 b 的 n 次幂。当 b = 0 时，有 f_b(n) = 0, n \in N^+. 特别的，约定 b^0=1，0^0 = 1. ]]></description>
-    <pubDate>Tue, 24 Nov 2026 09:33:01 GMT</pubDate>
-  </item><item>
-    <title>leet101.对称二叉树</title>
-    <link>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet101.symmetric-tree</link>
-    <guid>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet101.symmetric-tree</guid>
-    <description><![CDATA[ 题目描述 给你一个二叉树的根节点 root ， 检查它是否轴对称。 示例 1： 输入：root = [1,2,2,3,4,4,3] 输出：true 示例 2： 输入：root = [1,2,2,null,3,null,3] 输出：false 提示： 树中节点数目在范围 [1, 1000] 内 -100 &lt;= Node.val &lt;= 100 进阶： 你可以运用递归和迭代两种方法解决这个问题吗？ 思路 粗看一下至少有两种写法 层序遍历，然后判断每层是否是镜像的（回文串）。注意只有一个孩子的，另一边要填充 null，否则判断不出结构 判断中序遍历序列是否为回文串。由于存在单个孩子，所以还... ]]></description>
-    <pubDate>Tue, 24 Nov 2026 09:33:01 GMT</pubDate>
-  </item><item>
-    <title>leet3411.最长乘积等价子数组</title>
-    <link>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet3411.maximum-subarray-with-equal-products</link>
-    <guid>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet3411.maximum-subarray-with-equal-products</guid>
-    <description><![CDATA[ 题目描述 给你一个由正整数组成的数组 nums。 如果一个数组 arr 满足 prod(arr) == lcm(arr) * gcd(arr)，则称其为 乘积等价数组，其中： prod(arr) 表示 arr 中所有元素的乘积。 gcd(arr) 表示 arr 中所有元素的最大公因数 (GCD)。 lcm(arr) 表示 arr 中所有元素的最小公倍数 (LCM)。 返回数组 nums 的最长乘积等价子数组的长度。 示例 1： 输入： nums = [1,2,1,2,1,1,1] 输出： 5 解释： 最长的乘积等价子数组是 [1, 2, 1, 1, 1]，其中 prod([1, 2, 1, 1... ]]></description>
-    <pubDate>Tue, 24 Nov 2026 09:33:01 GMT</pubDate>
-  </item><item>
-    <title>202509151012动态库搜索路径三两事</title>
-    <link>https://guyueshui.github.io/__zettel/202509151012%E6%8C%87%E5%AE%9A%E5%8A%A8%E6%80%81%E5%BA%93%E6%90%9C%E7%B4%A2%E8%B7%AF%E5%BE%84</link>
-    <guid>https://guyueshui.github.io/__zettel/202509151012%E6%8C%87%E5%AE%9A%E5%8A%A8%E6%80%81%E5%BA%93%E6%90%9C%E7%B4%A2%E8%B7%AF%E5%BE%84</guid>
-    <description><![CDATA[ 编译器可以通过-Wl将选项传递给链接器ld。 例如指定动态库搜索路径，see also ^0d5d11 gcc -Wl,-rpath=./ # 等价于 gcc -Wl,rpath,./ # 传多个path gcc -Wl,-rpath=/path1,-rpath=/path2 gcc -Wl,-rpath=/path1 -Wl,-rpath=/path2 上面的命令其实会将这些路径写到elf文件的rpath/runpath字段下。然后运行时会读取这个路径去检索其以来的动态库。 今天（26/7/10）又踩了一个坑。如果你的代码要连接一个外部库 A，但是 libA.so 依然依赖 A 1, A 2... ]]></description>
-    <pubDate>Thu, 12 Nov 2026 09:19:30 GMT</pubDate>
-  </item><item>
-    <title>leet2747.统计没有收到请求的服务器数目</title>
-    <link>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet2747.count-zero-request-servers</link>
-    <guid>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet2747.count-zero-request-servers</guid>
-    <description><![CDATA[ 题目描述 给你一个整数 n ，表示服务器的总数目，再给你一个下标从 0 开始的 二维 整数数组 logs ，其中 logs[i] = [server_id, time] 表示 id 为 server_id 的服务器在 time 时收到了一个请求。 同时给你一个整数 x 和一个下标从 0 开始的整数数组 queries 。 请你返回一个长度等于 queries.length 的数组 arr ，其中 arr[i] 表示在时间区间 [queries[i] - x, queries[i]] 内没有收到请求的服务器数目。 注意时间区间是个闭区间。 示例 1： 输入：n = 3, logs = [[1,3... ]]></description>
-    <pubDate>Thu, 12 Nov 2026 09:19:30 GMT</pubDate>
   </item>
     </channel>
   </rss>
