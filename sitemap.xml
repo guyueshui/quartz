@@ -9,7 +9,7 @@
     <lastmod>2025-10-07T05:09:30.000Z</lastmod>
   </url><url>
     <loc>https://guyueshui.github.io/Blogs/post/LeetCode-Sum-of-Two-Integers</loc>
-    <lastmod>2026-11-03T09:50:54.000Z</lastmod>
+    <lastmod>2026-12-23T07:58:08.000Z</lastmod>
   </url><url>
     <loc>https://guyueshui.github.io/Blogs/post/Linux-%E7%9B%B8%E5%85%B3%E4%BF%A1%E6%81%AF%E9%80%9F%E6%9F%A5</loc>
     <lastmod>2026-08-06T07:14:37.000Z</lastmod>
@@ -660,7 +660,7 @@
     <lastmod>2026-06-05T09:19:43.000Z</lastmod>
   </url><url>
     <loc>https://guyueshui.github.io/__zettel/202606091445%E4%BD%8D%E8%BF%90%E7%AE%97</loc>
-    <lastmod>2026-11-03T09:50:54.000Z</lastmod>
+    <lastmod>2026-12-23T07:58:08.000Z</lastmod>
   </url><url>
     <loc>https://guyueshui.github.io/__zettel/202606120940%E5%BF%AB%E9%80%9F%E5%B9%82</loc>
     <lastmod>2026-11-24T09:33:01.000Z</lastmod>
@@ -703,6 +703,9 @@
   </url><url>
     <loc>https://guyueshui.github.io/__zettel/202612011040pele-example</loc>
     <lastmod>2026-12-02T09:27:47.000Z</lastmod>
+  </url><url>
+    <loc>https://guyueshui.github.io/__zettel/202612101520%E6%8A%95%E7%A5%A8%E7%AE%97%E6%B3%95</loc>
+    <lastmod>2026-12-23T07:58:08.000Z</lastmod>
   </url><url>
     <loc>https://guyueshui.github.io/assets/excalidraw/Scripts/Downloaded/Add-Link-to-Existing-File-and-Open</loc>
     <lastmod>2024-12-20T15:17:17.000Z</lastmod>
@@ -1022,8 +1025,17 @@
     <loc>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet1345.jump-game-iv</loc>
     <lastmod>2026-05-21T09:27:57.000Z</lastmod>
   </url><url>
+    <loc>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet135.candy</loc>
+    <lastmod>2026-12-23T07:58:08.000Z</lastmod>
+  </url><url>
     <loc>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet1351.count-negative-numbers-in-a-sorted-matrix</loc>
     <lastmod>2026-12-08T09:09:33.000Z</lastmod>
+  </url><url>
+    <loc>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet136.single-number</loc>
+    <lastmod>2026-12-23T07:58:08.000Z</lastmod>
+  </url><url>
+    <loc>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet137.single-number-ii</loc>
+    <lastmod>2026-12-23T07:58:08.000Z</lastmod>
   </url><url>
     <loc>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet1385.find-the-distance-value-between-two-arrays</loc>
     <lastmod>2026-11-06T08:23:09.000Z</lastmod>
@@ -1045,6 +1057,9 @@
   </url><url>
     <loc>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet1674.minimum-moves-to-make-array-complementary</loc>
     <lastmod>2026-06-30T09:38:35.000Z</lastmod>
+  </url><url>
+    <loc>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet169.majority-element</loc>
+    <lastmod>2026-12-23T07:58:08.000Z</lastmod>
   </url><url>
     <loc>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet1792.maximum-average-pass-ratio</loc>
     <lastmod>2026-07-06T09:19:46.000Z</lastmod>
@@ -1100,6 +1115,9 @@
     <loc>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet703.kth-largest-element-in-a-stream</loc>
     <lastmod>2026-07-06T09:19:46.000Z</lastmod>
   </url><url>
+    <loc>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet768.max-chunks-to-make-sorted-ii</loc>
+    <lastmod>2026-12-23T07:58:08.000Z</lastmod>
+  </url><url>
     <loc>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet862.shortest-subarray-with-sum-at-least-k</loc>
     <lastmod>2026-06-30T09:38:35.000Z</lastmod>
   </url><url>
@@ -1137,5 +1155,5 @@
     <lastmod>2026-05-15T08:20:06.000Z</lastmod>
   </url><url>
     <loc>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/%E7%AE%97%E6%B3%95%E6%91%98%E8%A6%81</loc>
-    <lastmod>2026-10-22T09:47:59.000Z</lastmod>
+    <lastmod>2026-12-23T07:58:08.000Z</lastmod>
   </url></urlset>

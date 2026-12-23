@@ -6,65 +6,65 @@
       <description>最近的10条笔记 on Learn2Live</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
+    <title>LeetCode: Sum of Two Integers</title>
+    <link>https://guyueshui.github.io/Blogs/post/LeetCode-Sum-of-Two-Integers</link>
+    <guid>https://guyueshui.github.io/Blogs/post/LeetCode-Sum-of-Two-Integers</guid>
+    <description><![CDATA[ 记录一下LeetCode做的一道题。要求实现两个整数的加法，但不能使用内置的+或-. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 07:58:08 GMT</pubDate>
+  </item><item>
+    <title>202606091445位运算</title>
+    <link>https://guyueshui.github.io/__zettel/202606091445%E4%BD%8D%E8%BF%90%E7%AE%97</link>
+    <guid>https://guyueshui.github.io/__zettel/202606091445%E4%BD%8D%E8%BF%90%E7%AE%97</guid>
+    <description><![CDATA[ 异或 常用运算符： C/C++: ^ / xor Python: ^ 真值表 结果000110011101 性质1：0是异或的单位元 即，0 ^ a = a，满足交换律 性质2：任何数异或自己等于0 即，a ^ a = 0 性质3：异或同一个数两次等于啥也没做 即，a ^ b ^ b = a. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 07:58:08 GMT</pubDate>
+  </item><item>
+    <title>202612101520投票算法</title>
+    <link>https://guyueshui.github.io/__zettel/202612101520%E6%8A%95%E7%A5%A8%E7%AE%97%E6%B3%95</link>
+    <guid>https://guyueshui.github.io/__zettel/202612101520%E6%8A%95%E7%A5%A8%E7%AE%97%E6%B3%95</guid>
+    <description><![CDATA[ 投票算法 该算法（Boyer-Moore Voting Algorithm）用于在众数严格大于整体基数一半的情况下，以 O(n) 的时间复杂度和 O(1) 的空间复杂度确定整体的众数。其核心思想如下： 遍历数组，维护一个“候选人”和“票数”。如果当前元素等于候选人，票数加一；如果不等，票数减一。当票数归零时，更换当前元素为新的候选人。因为目标元素出现次数超过一半，即使它和其他所有元素“两两抵消”，最后剩下的候选人依然是它。. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 07:58:08 GMT</pubDate>
+  </item><item>
+    <title>leet135.分发糖果</title>
+    <link>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet135.candy</link>
+    <guid>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet135.candy</guid>
+    <description><![CDATA[  ℹ 已自动补全编号，文件名为「leet135.candy」。 题目描述 n 个孩子站成一排。 给你一个整数数组 ratings 表示每个孩子的评分。 你需要按照以下要求，给这些孩子分发糖果： 每个孩子 至少 分配到 1 个糖果。 相邻两个孩子中，评分 更高 的那个会获得更多的糖果。 请你给每个孩子分发糖果，计算并返回需要准备的 最少 糖果数目。 示例 1： 输入：ratings = [1,0,2] 输出：5 解释：你可以分别给第一个、第二个、第三个孩子分发 2、1、2 颗糖果。 示例 2： 输入：ratings = [1,2,2] 输出：4 解释：你可以分别给第一个、第二个、第三个孩子分发 ... ]]></description>
+    <pubDate>Wed, 23 Dec 2026 07:58:08 GMT</pubDate>
+  </item><item>
+    <title>leet136.只出现一次的数字</title>
+    <link>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet136.single-number</link>
+    <guid>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet136.single-number</guid>
+    <description><![CDATA[  ℹ 已自动补全编号，文件名为「leet136.single-number」。 题目描述 给你一个 非空 整数数组 nums ，除了某个元素只出现一次以外，其余每个元素均出现两次。找出那个只出现了一次的元素。 你必须设计并实现线性时间复杂度的算法来解决此问题，且该算法只使用常量额外空间。 示例 1 ： 输入： nums = [2,2,1] 输出： 1 示例 2 ： 输入： nums = [4,1,2,1,2] 输出： 4 示例 3 ： 输入： nums = [1] 输出： 1 提示： 1 &lt;= nums.length &lt;= 3 * 10^4 -3 * 10^4 &lt;= nums... ]]></description>
+    <pubDate>Wed, 23 Dec 2026 07:58:08 GMT</pubDate>
+  </item><item>
+    <title>leet137.只出现一次的数字 II</title>
+    <link>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet137.single-number-ii</link>
+    <guid>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet137.single-number-ii</guid>
+    <description><![CDATA[  ℹ 已自动补全编号，文件名为「leet137.single-number-ii」。 题目描述 给你一个整数数组 nums ，除某个元素仅出现 一次 外，其余每个元素都恰出现 三次。请你找出并返回那个只出现了一次的元素。 你必须设计并实现线性时间复杂度的算法且使用常数级空间来解决此问题。 示例 1： 输入：nums = [2,2,3,2] 输出：3 示例 2： 输入：nums = [0,1,0,1,0,1,99] 输出：99 提示： 1 &lt;= nums.length &lt;= 3 * 10^4 -2^31 &lt;= nums[i] &lt;= 2^31 - 1 nums 中，除某个元... ]]></description>
+    <pubDate>Wed, 23 Dec 2026 07:58:08 GMT</pubDate>
+  </item><item>
+    <title>leet169.多数元素</title>
+    <link>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet169.majority-element</link>
+    <guid>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet169.majority-element</guid>
+    <description><![CDATA[  ℹ 已自动补全编号，文件名为「leet169.majority-element」。 题目描述 给定一个大小为 n 的数组 nums ，返回其中的多数元素。多数元素是指在数组中出现次数 大于 ⌊ n/2 ⌋ 的元素。 你可以假设数组是非空的，并且给定的数组总是存在多数元素。 示例 1： 输入：nums = [3,2,3] 输出：3 示例 2： 输入：nums = [2,2,1,1,1,2,2] 输出：2 提示： n == nums.length 1 &lt;= n &lt;= 5 * 10^4 -10^9 &lt;= nums[i] &lt;= 10^9 输入保证数组中一定有一个多数元素。 进... ]]></description>
+    <pubDate>Wed, 23 Dec 2026 07:58:08 GMT</pubDate>
+  </item><item>
+    <title>leet768.最多能完成排序的块 II</title>
+    <link>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet768.max-chunks-to-make-sorted-ii</link>
+    <guid>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet768.max-chunks-to-make-sorted-ii</guid>
+    <description><![CDATA[  ℹ 已自动补全编号，文件名为「leet768.max-chunks-to-make-sorted-ii」。 题目描述 给你一个整数数组 arr 。 将 arr 分割成若干 块 ，并将这些块分别进行排序。之后再连接起来，使得连接的结果和按升序排序后的原数组相同。 返回能将数组分成的最多块数？ 示例 1： 输入：arr = [5,4,3,2,1] 输出：1 解释： 将数组分成2块或者更多块，都无法得到所需的结果。 例如，分成 [5, 4], [3, 2, 1] 的结果是 [4, 5, 1, 2, 3]，这不是有序的数组。 示例 2： 输入：arr = [2,1,3,4,4] 输出：4 解释： 可... ]]></description>
+    <pubDate>Wed, 23 Dec 2026 07:58:08 GMT</pubDate>
+  </item><item>
+    <title>算法摘要</title>
+    <link>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/%E7%AE%97%E6%B3%95%E6%91%98%E8%A6%81</link>
+    <guid>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/%E7%AE%97%E6%B3%95%E6%91%98%E8%A6%81</guid>
+    <description><![CDATA[ 单调队列可以记录子数组的最值，次最值，等等 子数组的和可以转换为前缀和的差 子数组批量增删可以转化为差分数组的边界调整 二分法要考虑边界外的元素具备什么性质，具体看灵神视频教程。 ⁠1. 数组类问题 技巧， ⁠1.1. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 07:58:08 GMT</pubDate>
+  </item><item>
     <title>leet11.盛最多水的容器</title>
     <link>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet11.container-with-most-water</link>
     <guid>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet11.container-with-most-water</guid>
     <description><![CDATA[  ℹ 已自动补全编号，文件名为「leet11.container-with-most-water」。 题目描述 给定一个长度为 n 的整数数组 height 。有 n 条垂线，第 i 条线的两个端点是 (i, 0) 和 (i, height[i]) 。 找出其中的两条线，使得它们与 x 轴共同构成的容器可以容纳最多的水。 返回容器可以储存的最大水量。 说明： 你不能倾斜容器。 示例 1： 输入：[1,8,6,2,5,4,8,3,7] 输出：49 解释：图中垂直线代表输入数组 [1,8,6,2,5,4,8,3,7]。在此情况下，容器能够容纳水（表示为蓝色部分）的最大值为 49。 示例 2： 输入... ]]></description>
     <pubDate>Tue, 08 Dec 2026 09:09:33 GMT</pubDate>
-  </item><item>
-    <title>leet1351.统计有序矩阵中的负数</title>
-    <link>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet1351.count-negative-numbers-in-a-sorted-matrix</link>
-    <guid>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet1351.count-negative-numbers-in-a-sorted-matrix</guid>
-    <description><![CDATA[ 题目描述 给你一个 m * n 的矩阵 grid，矩阵中的元素无论是按行还是按列，都以非严格递减顺序排列。 请你统计并返回 grid 中 负数 的数目。 示例 1： 输入：grid = [[4,3,2,-1],[3,2,1,-1],[1,1,-1,-2],[-1,-1,-2,-3]] 输出：8 解释：矩阵中共有 8 个负数。 示例 2： 输入：grid = [[3,2],[1,0]] 输出：0 提示： m == grid.length n == grid[i].length 1 &lt;= m, n &lt;= 100 -100 &lt;= grid[i][j] &lt;= 100 进阶： 你... ]]></description>
-    <pubDate>Tue, 08 Dec 2026 09:09:33 GMT</pubDate>
-  </item><item>
-    <title>leet240.搜索二维矩阵 II</title>
-    <link>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet240.search-a-2d-matrix-ii</link>
-    <guid>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet240.search-a-2d-matrix-ii</guid>
-    <description><![CDATA[  ℹ 已自动补全编号，文件名为「leet240.search-a-2d-matrix-ii」。 题目描述 编写一个高效的算法来搜索 m x n 矩阵 matrix 中的一个目标值 target 。该矩阵具有以下特性： 每行的元素从左到右升序排列。 每列的元素从上到下升序排列。 示例 1： 输入：matrix = [[1,4,7,11,15],[2,5,8,12,19],[3,6,9,16,22],[10,13,14,17,24],[18,21,23,26,30]], target = 5 输出：true 示例 2： 输入：matrix = [[1,4,7,11,15],[2,5,8,12,19... ]]></description>
-    <pubDate>Tue, 08 Dec 2026 09:09:33 GMT</pubDate>
-  </item><item>
-    <title>拓扑排序</title>
-    <link>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F</link>
-    <guid>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F</guid>
-    <description><![CDATA[ 一个有向无环图，可以进行拓扑排序（Topological sorting）。引用维基百科的定义， 例如，图形的顶点可以表示要执行的任务，并且边可以表示一个任务必须在另一个任务之前执行的约束；在这个应用中，拓扑排序只是一个有效的任务顺序。 当且仅当图中没有定向环时（即有向无环图），才有可能进行拓扑排序。 任何有向无环图至少有一个拓扑排序。已知有算法可以在线性时间内，构建任何有向无环图的拓扑排序。 在图论中，由一个有向无环图的顶点组成的序列，当且仅当满足下列条件时，才能称为该图的一个拓扑排序： 序列中包含每个顶点，且每个顶点只出现一次； 若 A 在序列中排在 B 的前面，则在图中不存在从 B 到 ... ]]></description>
-    <pubDate>Tue, 08 Dec 2026 09:09:33 GMT</pubDate>
-  </item><item>
-    <title>202606252211最小公倍数</title>
-    <link>https://guyueshui.github.io/__zettel/202606252211%E6%9C%80%E5%B0%8F%E5%85%AC%E5%80%8D%E6%95%B0</link>
-    <guid>https://guyueshui.github.io/__zettel/202606252211%E6%9C%80%E5%B0%8F%E5%85%AC%E5%80%8D%E6%95%B0</guid>
-    <description><![CDATA[ 最小公倍数 什么是最小公倍数？ 对于 a, b \in Z，若有 p \in Z 使得 a~|~p 且 b ~|~ p，则称 p 是 a,b 的公倍数。公倍数不止一个，其中最小的称为最小公倍数，记作 \text{lcm(a,~b)}. ]]></description>
-    <pubDate>Wed, 02 Dec 2026 09:27:47 GMT</pubDate>
-  </item><item>
-    <title>202612011040pele-example</title>
-    <link>https://guyueshui.github.io/__zettel/202612011040pele-example</link>
-    <guid>https://guyueshui.github.io/__zettel/202612011040pele-example</guid>
-    <description><![CDATA[ pele-example Pele is a lightweight open source library that renders Mermaid diagrams to SVG, themed with CSS variables. ]]></description>
-    <pubDate>Wed, 02 Dec 2026 09:27:47 GMT</pubDate>
-  </item><item>
-    <title>leet105.从前序与中序遍历序列构造二叉树</title>
-    <link>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet105.construct-binary-tree-from-preorder-and-inorder-traversal</link>
-    <guid>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet105.construct-binary-tree-from-preorder-and-inorder-traversal</guid>
-    <description><![CDATA[ 题目描述 给定两个整数数组 preorder 和 inorder ，其中 preorder 是二叉树的先序遍历， inorder 是同一棵树的中序遍历，请构造二叉树并返回其根节点。 示例 1: 输入: preorder = [3,9,20,15,7], inorder = [9,3,15,20,7] 输出: [3,9,20,null,null,15,7] 示例 2: 输入: preorder = [-1], inorder = [-1] 输出: [-1] 提示: 1 &lt;= preorder.length &lt;= 3000 inorder.length == preorder.leng... ]]></description>
-    <pubDate>Wed, 02 Dec 2026 09:27:47 GMT</pubDate>
-  </item><item>
-    <title>leet297.二叉树的序列化与反序列化</title>
-    <link>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet297.serialize-and-deserialize-binary-tree</link>
-    <guid>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/leet297.serialize-and-deserialize-binary-tree</guid>
-    <description><![CDATA[ 题目描述 序列化是将一个数据结构或者对象转换为连续的比特位的操作，进而可以将转换后的数据存储在一个文件或者内存中，同时也可以通过网络传输到另一个计算机环境，采取相反方式重构得到原数据。 请设计一个算法来实现二叉树的序列化与反序列化。这里不限定你的序列 / 反序列化算法执行逻辑，你只需要保证一个二叉树可以被序列化为一个字符串并且将这个字符串反序列化为原始的树结构。 提示: 输入输出格式与 LeetCode 目前使用的方式一致，详情请参阅 LeetCode 序列化二叉树的格式。你并非必须采取这种方式，你也可以采用其他的方法解决这个问题。 示例 1： 输入：root = [1,2,3,null,nu... ]]></description>
-    <pubDate>Wed, 02 Dec 2026 09:27:47 GMT</pubDate>
-  </item><item>
-    <title>二分法</title>
-    <link>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/%E4%BA%8C%E5%88%86%E6%B3%95</link>
-    <guid>https://guyueshui.github.io/%E6%B1%82%E8%81%8C/%E7%AE%97%E6%B3%95%E9%A2%98/%E4%BA%8C%E5%88%86%E6%B3%95</guid>
-    <description><![CDATA[  Slogan 有单调性的地方就有二分。 手写 lowerbound lowerbound 说起来也就是个二分。参考灵神的二分法视频教程，写出三种二分区间。 Key Insight 不要像传统二分那样去找答案在哪，而是要把区间之外的元素想清楚。 以闭区间为例，定义区间 [L, R]，我们想要知道区间里面的元素和 target 之间的大小关系。准确说，我们是要知道区间外的元素和 target 之间的大小关系。区间内的元素总是还未访问的。取区间中点 M，如果 ，我们立刻知道 若 A[M] &lt; target，则 [L, M] 内的元素都小于 target. ]]></description>
-    <pubDate>Wed, 02 Dec 2026 09:27:47 GMT</pubDate>
-  </item><item>
-    <title>202606161406排列组合</title>
-    <link>https://guyueshui.github.io/__zettel/202606161406%E6%8E%92%E5%88%97%E7%BB%84%E5%90%88</link>
-    <guid>https://guyueshui.github.io/__zettel/202606161406%E6%8E%92%E5%88%97%E7%BB%84%E5%90%88</guid>
-    <description><![CDATA[ 排列组合 ⁠1. ]]></description>
-    <pubDate>Thu, 26 Nov 2026 09:39:17 GMT</pubDate>
   </item>
     </channel>
   </rss>
